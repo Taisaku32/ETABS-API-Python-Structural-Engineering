@@ -1,0 +1,11 @@
+# Core dependencies for all scripts
+comtypes       # ETABS COM API connection (Windows only)
+pandas         # data manipulation
+openpyxl       # Excel read/write
+
+# Seismic visualization (graficas_derivas.py)
+matplotlib
+numpy
+
+# Response Spectrum scale factor update — Part 2 of ajuste.py (Windows only)
+pywin32        # win32com.client for reading Excel formulas via COM
